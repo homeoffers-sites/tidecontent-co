@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Content | We Buy Houses</title>
+<meta name="description" content="An easier way to sell your house, on your own timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d2a26;--muted:#5b6b66;--green:#2f5d50;--cream:#f7f3ec;--sand:#ebe3d6;--white:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:500;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.035em}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{position:absolute;inset:0 0 auto 0;z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:20px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+  .logo svg{width:30px;height:30px}
+  nav a{color:#fff;opacity:.92;text-decoration:none;margin-left:32px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+  nav a:hover{opacity:1}
+  .hero{position:relative;min-height:min(92vh,820px);padding:120px 0 80px;display:flex;align-items:center;color:#fff;
+    background:linear-gradient(100deg,rgba(18,32,28,.82) 0%,rgba(18,32,28,.55) 45%,rgba(18,32,28,.1) 100%),url(img/hero.jpg) center/cover no-repeat}
+  .hero .wrap{width:100%}
+  .hero h1{font-size:clamp(38px,5.6vw,66px);max-width:760px}
+  .hero p{font-size:19px;max-width:520px;margin:22px 0 34px;opacity:.92}
+  .hero h1{margin-bottom:36px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);padding:16px 30px;border-radius:999px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .btn span{transition:transform .15s}.btn:hover span{transform:translateX(4px)}
+  .btn:hover{transform:translateY(-2px)}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+  .pills span{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:7px 16px;font-size:14px}
+  section{padding:104px 0}
+  .eyebrow{color:var(--green);font-weight:800;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+  h2{font-size:clamp(30px,4vw,44px);max-width:640px}
+  .lead{color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.8;max-width:600px;margin-top:16px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
+  .step{background:var(--cream);border-radius:22px;padding:34px 30px}
+  .num{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:600;margin-bottom:22px}
+  .step h3{font-size:15px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;margin-bottom:10px}
+  h2.one{max-width:none;white-space:nowrap}
+  @media(max-width:860px){h2.one{white-space:normal}}
+  .step p{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.8}
+  .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .bens{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px;margin-top:34px}
+  .ben{display:flex;gap:14px}
+  .ben svg{flex:none;width:42px;height:42px;padding:10px;border-radius:12px;background:#fff;color:var(--green)}
+  .ben h4{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;margin-bottom:4px}
+  .ben p{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.8}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .chips span{border:1.5px solid var(--sand);border-radius:999px;padding:9px 18px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .split img{width:100%;height:600px;object-fit:cover;border-radius:26px;display:block}
+  .checks{list-style:none;margin-top:30px}
+  .checks li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--sand);font-size:17px}
+  .checks li:last-child{border-bottom:0}
+  .checks svg{flex:none;width:24px;height:24px;color:var(--green);margin-top:2px}
+  .band{background:var(--cream)}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:52px}
+  .gallery figure{position:relative;border-radius:22px;overflow:hidden}
+  .gallery img{width:100%;height:380px;object-fit:cover;display:block;transition:transform .6s}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{position:absolute;left:20px;bottom:18px;background:rgba(255,255,255,.94);border-radius:999px;padding:9px 18px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+  .cta{position:relative;color:#fff;text-align:center;padding:120px 0;
+    background:linear-gradient(rgba(29,52,45,.86),rgba(29,52,45,.86)),url(img/keys.jpg) center/cover no-repeat}
+  .cta h2{margin:0 auto}
+  .cta p{opacity:.92;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.8;max-width:560px;margin:18px auto 0}
+  footer{padding:40px 0;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media(max-width:860px){.bens{grid-template-columns:1fr}nav{display:none}.steps,.split,.gallery{grid-template-columns:1fr}.split img{height:340px}section{padding:76px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 15 16 5l12 10"/><path d="M8 13v13h16V13"/><path d="M13 26v-7h6v7"/></svg>
+    </a>
+    <nav><a href="#how">How it works</a><a href="#homes">Homes we buy</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Sell your house <span style="white-space:nowrap">as-is,</span><br>on your own timeline.</h1>
+    <a class="btn" href="#how">See how it works <span>&rarr;</span></a>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2 class="one">Three simple steps. No pressure.</h2>
+    <p class="lead">An easier way to sell, without the usual hassle.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Tell us about the house</h3><p>A quick five-minute call is all it takes.</p></div>
+      <div class="step"><div class="num">2</div><h3>Get your offer</h3><p>Based on the house and its condition, we make you our best offer.</p></div>
+      <div class="step"><div class="num">3</div><h3>Close when you're ready</h3><p>You choose the timeline that fits your needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="band">
+  <div class="wrap split">
+    <img src="img/fixer.jpg" alt="Weathered old house with a front porch" loading="lazy">
+    <div>
+      <h2 class="one">Less work. Fewer worries.</h2>
+      <div class="bens">
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><div><h4>No repairs or cleaning</h4><p>Skip the fixing, painting, and scrubbing.</p></div></div>
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><div><h4>No commissions or fees</h4><p>No agent commissions, no service fees.</p></div></div>
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><div><h4>Closing costs covered</h4><p>We pay the standard closing costs.</p></div></div>
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 .01M23 21v-2a4 4 0 0 0-3-3.87"/></svg><div><h4>No showings</h4><p>No open houses, no strangers walking through.</p></div></div>
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><div><h4>Your closing date</h4><p>You pick the day that works for you.</p></div></div>
+        <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 15l2 2 4-4"/></svg><div><h4>Mortgage, liens, back taxes</h4><p>Paid off at closing, straight from the sale price.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="homes">
+  <div class="wrap">
+    <div class="eyebrow">Homes we buy</div>
+    <h2>Houses in any condition.</h2>
+    <p class="lead">Older houses, inherited homes, rentals, and more.</p>
+    <div class="chips"><span>Need to sell fast</span><span>Relocating</span><span>Tired landlord</span><span>Downsizing</span></div>
+    <div class="gallery">
+      <figure><img src="img/street.jpg" alt="White two-story house with a front porch" loading="lazy"></figure>
+      <figure><img src="img/living.jpg" alt="Bright living room with large windows" loading="lazy"><figcaption>Move-in ready or not</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Already heard from us?</h2>
+    <p>Just reply to the email we sent you, and we'll go from there.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>&copy; 2026 Tide Content</span><span>We buy houses.</span></div>
+</footer>
+
+</body>
+</html>
